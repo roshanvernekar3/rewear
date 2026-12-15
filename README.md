@@ -34,8 +34,8 @@ A circular fashion storefront built with Next.js 16. Future-facing outerwear, co
 ## Quick Start
 
 ```bash
-git clone https://github.com/roshanvernekar3/01fe19bcs117-hwa-hackathon.git
-cd 01fe19bcs117-hwa-hackathon
+git clone https://github.com/roshanvernekar3/rewear.git
+cd rewear
 npm install
 
 # Configure environment
